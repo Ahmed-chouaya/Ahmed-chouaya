@@ -1,16 +1,34 @@
-## Hi there 👋
+<img src="banner.svg" alt="Ahmed Chouaya, AI systems engineer" width="100%" />
 
-<!--
-**Ahmed-chouaya/Ahmed-chouaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI systems engineer. I build agent infrastructure and the software behind creator sponsorships.
 
-Here are some ideas to get you started:
+I run [The Influencers Lab](https://www.theinfluencerslab.com), an influencer marketing agency for dev tools, and I build [Sponsrs](https://sponsrs.link), sponsorship intelligence across every niche.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="sec1.svg" alt="What I am building" width="100%" />
+
+|  | Project | What it is |
+|:--:|---|---|
+| <img src="icon-forge.svg" width="26" /> | **[forge](https://github.com/Ahmed-chouaya/forge)** | A Rust runtime that enforces a method on coding agents. Every correction becomes a check, debt only ratchets down, and an agent proves its work before it finishes. *Alpha, started November 2026.* |
+| <img src="icon-sponsrs.svg" width="26" /> | **[Sponsrs](https://sponsrs.link)** | Sponsor intel with receipts. About 140,000 sponsored videos and 13,000 brands across YouTube and TikTok, each deal linked to the video that proves it. MCP server and REST API. |
+| <img src="icon-lab.svg" width="26" /> | **[The Influencers Lab](https://www.theinfluencerslab.com)** | Campaigns for dev-tool brands, where the creator shortlist comes from data we built. |
+
+<img src="sec2.svg" alt="Open source" width="100%" />
+
+|  | Project | What it is | State |
+|:--:|---|---|---|
+| <img src="icon-ima.svg" width="26" /> | **[ima-agent](https://github.com/Ahmed-chouaya/ima-agent)** | Multi-agent framework for influencer marketing. Eight specialist roles, 35+ workflows, campaign knowledge base. | Runs our discovery |
+| <img src="icon-hermes.svg" width="26" /> | **[IMA-hermes-agent](https://github.com/Ahmed-chouaya/IMA-hermes-agent)** | Finds YouTube creators, pulls personalisation hooks from their videos, drafts cold emails in your voice. | Working |
+| <img src="icon-grumpy.svg" width="26" /> | **[grumpy](https://github.com/Ahmed-chouaya/grumpy)** | A code reviewer on Google ADK that roasts your PR in one to three sentences, then admits what was good. | Finished, as a joke |
+| <img src="icon-spark.svg" width="26" /> | **[spark](https://github.com/Ahmed-chouaya/spark)** | A mascot for Claude Code. Shows what your agent is doing, asks before it acts. | v0.1 |
+| <img src="icon-algomath.svg" width="26" /> | **[algomath](https://github.com/Ahmed-chouaya/algomath)** | Turns algorithms from academic PDFs into runnable Python, with checks against hallucination. | Experimental |
+| <img src="icon-milos.svg" width="26" /> | **[milos_noctalia](https://github.com/Ahmed-chouaya/milos_noctalia)** | My NixOS desktop, built on niri and noctalia. | Personal, maintained |
+
+<img src="sec3.svg" alt="How I work" width="100%" />
+
+- A correction that is not a test will happen again. So corrections become checks.
+- Small surfaces, real tests, and evidence a human can review.
+- If I would not use it, I do not publish it.
+
+<img src="sec4.svg" alt="Elsewhere" width="100%" />
+
+[Portfolio](https://www.ahmedchouaya.site) · [LinkedIn](https://www.linkedin.com/in/ahmedchouaya) · [Sponsrs](https://sponsrs.link) · [GitHub](https://github.com/Ahmed-chouaya)
