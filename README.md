@@ -2,7 +2,11 @@
   <img src="banner.png" alt="Ahmed Chouaya, AI systems engineer, drawn as a pixel-art character" width="100%">
 </p>
 
-<img src="mascot.gif" align="right" width="132" alt="Ahmed as a pixel-art character, breathing">
+<picture align="right">
+  <source media="(prefers-reduced-motion: reduce)" srcset="mascot-still.svg" type="image/svg+xml">
+  <source srcset="mascot.svg" type="image/svg+xml">
+  <img src="mascot.gif" align="right" width="128" alt="Ahmed as a pixel-art character, breathing">
+</picture>
 
 AI systems engineer. I build agent infrastructure and the software behind creator sponsorships.
 
