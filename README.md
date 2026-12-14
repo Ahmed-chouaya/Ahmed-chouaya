@@ -8,7 +8,8 @@ I run [The Influencers Lab](https://www.theinfluencerslab.com), an influencer ma
 
 |  | Project | What it is |
 |:--:|---|---|
-| <img src="icon-forge.svg" width="26" /> | **[forge](https://github.com/Ahmed-chouaya/forge)** | A Rust runtime that enforces a method on coding agents. Every correction becomes a check, debt only ratchets down, and an agent proves its work before it finishes. *Alpha, started November 2026.* |
+| <img src="icon-forge.svg" width="26" /> | **[forge](https://github.com/Ahmed-chouaya/forge)** | A quality gate for coding agents. Every correction becomes a check, debt only ratchets down, and an agent proves its work before it finishes. *v0.1.* |
+| <img src="icon-personal-os.svg" width="26" /> | **[personal-os](https://github.com/Ahmed-chouaya/personal-os)** | A daemon that works toward the goals in your `goals.md` and shows what needs you in a local dashboard. Rust and TypeScript, on your machine only. *v0.1.* |
 | <img src="icon-sponsrs.svg" width="26" /> | **[Sponsrs](https://sponsrs.link)** | Sponsor intel with receipts. About 140,000 sponsored videos and 13,000 brands across YouTube and TikTok, each deal linked to the video that proves it. MCP server and REST API. |
 | <img src="icon-lab.svg" width="26" /> | **[The Influencers Lab](https://www.theinfluencerslab.com)** | Campaigns for dev-tool brands, where the creator shortlist comes from data we built. |
 
