@@ -3,8 +3,9 @@
 </p>
 
 <picture align="right">
-  <source media="(prefers-reduced-motion: reduce)" srcset="mascot-still.svg">
-  <img src="mascot.svg" align="right" width="128" alt="Ahmed as a pixel-art character, breathing">
+  <source media="(prefers-reduced-motion: reduce)" srcset="mascot-still.svg" type="image/svg+xml">
+  <source srcset="mascot.svg" type="image/svg+xml">
+  <img src="mascot.gif" align="right" width="128" alt="Ahmed as a pixel-art character, breathing">
 </picture>
 
 AI systems engineer. I build agent infrastructure and the software behind creator sponsorships.
