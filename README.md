@@ -1,10 +1,16 @@
-<img src="banner.svg" alt="Ahmed Chouaya, AI systems engineer" width="100%" />
+<p align="center">
+  <img src="banner.png" alt="Ahmed Chouaya, AI systems engineer, drawn as a pixel-art character" width="100%">
+</p>
+
+<img src="mascot.gif" align="right" width="132" alt="Ahmed as a pixel-art character, breathing">
 
 AI systems engineer. I build agent infrastructure and the software behind creator sponsorships.
 
 I run [The Influencers Lab](https://www.theinfluencerslab.com), an influencer marketing agency for dev tools, and I build [Sponsrs](https://sponsrs.link), sponsorship intelligence across every niche.
 
-<img src="sec1.svg" alt="What I am building" width="100%" />
+<br clear="both">
+
+<img src="sec1.png" alt="What I am building" width="100%" />
 
 |  | Project | What it is |
 |:--:|---|---|
@@ -13,7 +19,7 @@ I run [The Influencers Lab](https://www.theinfluencerslab.com), an influencer ma
 | <img src="icon-sponsrs.svg" width="26" /> | **[Sponsrs](https://sponsrs.link)** | Sponsor intel with receipts. About 140,000 sponsored videos and 13,000 brands across YouTube and TikTok, each deal linked to the video that proves it. MCP server and REST API. |
 | <img src="icon-lab.svg" width="26" /> | **[The Influencers Lab](https://www.theinfluencerslab.com)** | Campaigns for dev-tool brands, where the creator shortlist comes from data we built. |
 
-<img src="sec2.svg" alt="Open source" width="100%" />
+<img src="sec2.png" alt="Open source" width="100%" />
 
 |  | Project | What it is | State |
 |:--:|---|---|---|
@@ -24,12 +30,12 @@ I run [The Influencers Lab](https://www.theinfluencerslab.com), an influencer ma
 | <img src="icon-algomath.svg" width="26" /> | **[algomath](https://github.com/Ahmed-chouaya/algomath)** | Turns algorithms from academic PDFs into runnable Python, with checks against hallucination. | Experimental |
 | <img src="icon-milos.svg" width="26" /> | **[milos_noctalia](https://github.com/Ahmed-chouaya/milos_noctalia)** | My NixOS desktop, built on niri and noctalia. | Personal, maintained |
 
-<img src="sec3.svg" alt="How I work" width="100%" />
+<img src="sec3.png" alt="How I work" width="100%" />
 
 - A correction that is not a test will happen again. So corrections become checks.
 - Small surfaces, real tests, and evidence a human can review.
 - If I would not use it, I do not publish it.
 
-<img src="sec4.svg" alt="Elsewhere" width="100%" />
+<img src="sec4.png" alt="Elsewhere" width="100%" />
 
 [Portfolio](https://www.ahmedchouaya.site) · [LinkedIn](https://www.linkedin.com/in/ahmedchouaya) · [Sponsrs](https://sponsrs.link) · [GitHub](https://github.com/Ahmed-chouaya)
